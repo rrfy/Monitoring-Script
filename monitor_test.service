@@ -1,0 +1,12 @@
+
+[Unit]
+Description=Monitoring process "test"
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/monitor_test.sh
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
